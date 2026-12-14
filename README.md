@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Hi there 👋, I'm Zoha Rashid
@@ -11,6 +12,8 @@
   <img src="https://img.shields.io/badge/Computer%20Vision-Learning-6366F1?style=flat-square" alt="Computer Vision"/>
   <img src="https://img.shields.io/badge/Software%20Development-Building-0EA5E9?style=flat-square" alt="Software Development"/>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=zoharashid94-max&label=Profile%20Views&color=8B5CF6&style=flat-square" alt="Profile Views"/>
 
 </div>
 
