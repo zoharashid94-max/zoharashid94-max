@@ -1,51 +1,50 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:242044,50:635B9E,100:B8A5E8&height=180&section=header&text=ZOHA%20RASHID&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Graduate%20%7C%20AI%20%26%20Computer%20Vision&descSize=13&descAlignY=60" alt="Zoha Rashid banner"/>
+# Hi there 👋, I'm Zoha Rashid
 
-# HEY THERE 👋
+### Computer Science Graduate
 
-*From learning to building.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Deep+Learning+%26+Computer+Vision;Building+Projects+and+Growing+Every+Day" alt="Animated introduction"/>
 
-<img src="https://komarev.com/ghpvc/?username=zoharashid94-max&label=PROFILE%20VIEWS&color=8174B8&style=flat-square" alt="Profile views"/>
+<p>
+  <img src="https://img.shields.io/badge/AI-Exploring-8B5CF6?style=flat-square" alt="Artificial Intelligence"/>
+  <img src="https://img.shields.io/badge/Computer%20Vision-Learning-6366F1?style=flat-square" alt="Computer Vision"/>
+  <img src="https://img.shields.io/badge/Software%20Development-Building-0EA5E9?style=flat-square" alt="Software Development"/>
+</p>
 
 </div>
 
 ---
 
-### 👩‍💻 About Me
+## 👩‍💻 About Me
 
-I'm **Zoha Rashid**, a Computer Science graduate from Government Sadiq College Women University, Bahawalpur, Pakistan.
+I'm a Computer Science graduate from Government Sadiq College Women University, Bahawalpur, Pakistan, interested in technology and practical problem-solving.
 
-- 🔭 Interested in Artificial Intelligence and Computer Vision
-- 🧠 Worked on brain tumor classification using deep learning
-- 💻 Build projects in AI, web development, and Android development
-- 🌱 Continuously learning and exploring new technologies
-- 🎯 Interested in research, innovation, and meaningful technology
+- 🎓 Completed my Bachelor's degree in Computer Science.
+- 🧠 Worked on brain tumor classification using MRI images and Vision Transformer.
+- 🤖 Interested in Artificial Intelligence, Deep Learning, and Computer Vision.
+- 💻 Enjoy developing software projects and exploring new technologies.
+- 🌱 Always learning, improving, and building new skills.
 
 ---
 
-### 🛠️ Languages and Tools
+## 🛠️ Languages & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,flask,fastapi,sqlite,androidstudio,git,github,vscode&perline=7" alt="Languages and tools"/>
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,flask,fastapi,sqlite,androidstudio,git,github,vscode" alt="Languages and development tools"/>
 
 </div>
 
 ---
 
-### 🔥 GitHub Stats
+## 📊 GitHub Overview
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=zoharashid94-max&show_icons=true&hide_border=true&bg_color=242044&title_color=B8A5E8&icon_color=A99AE0&text_color=E8E4F5" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=zoharashid94-max&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zoharashid94-max&layout=compact&hide_border=true&bg_color=242044&title_color=B8A5E8&text_color=E8E4F5" alt="Most used languages"/>
-
-<br/>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=zoharashid94-max&hide_border=true&background=242044&ring=B8A5E8&fire=E6A4C8&currStreakLabel=B8A5E8&sideLabels=E8E4F5&dates=B9B4D0" alt="GitHub contribution streak"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zoharashid94-max&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
 </div>
 
@@ -53,13 +52,10 @@ I'm **Zoha Rashid**, a Computer Science graduate from Government Sadiq College W
 
 <div align="center">
 
-### 🤝 Let's Connect
+### ✨ From learning to building.
 
-*Always learning. Always building.*
-
-<br/>
-
-<img src="./zoha-signature.svg" width="230" alt="Zoha Rashid signature"/>
+*Thanks for visiting my profile!*
 
 </div>
+
 
